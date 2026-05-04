@@ -7,150 +7,96 @@
   box-sizing: border-box;
 }
 
-/* paletinha de cores legais */
-:root {
-  --verde: #1f7a63;
-  --verde-escuro: #145c4a;
-  --azul: #1d3557;
-  --azul-escuro: #0f172a;
-  --fundo: #e6ecf2;
-  --card: #f8fafc;
-  --texto: #1e293b;
-  --branco: #ffffff;
-}
-
-/* base do conteúdo */
+/* base */
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: linear-gradient(to bottom, #dbe4ec, #e6ecf2);
-  color: var(--texto);
-  line-height: 1.6;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, rgb(230, 236, 242), rgb(219, 228, 236));
+  color: rgb(30, 41, 59);
 }
 
-/* header */
+/* intro */
 .box-introducao {
-  background: linear-gradient(135deg, var(--verde), var(--azul));
-  color: var(--branco);
-  padding: 35px 20px;
   text-align: center;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  padding: 30px;
+  background: linear-gradient(135deg, rgb(31, 122, 99), rgb(29, 53, 87));
+  color: white;
 }
 
-/* menu de navegação */
+/* Menuzinho para navegação */
 nav {
   margin-top: 15px;
 }
 
-/* Botões */
 .link {
-  display: inline-block;
-  background: var(--branco);
-  color: var(--azul);
+  text-decoration: none;
+  color: rgb(29, 53, 87);
+  background: white;
   padding: 10px 20px;
   border-radius: 8px;
-  text-decoration: none;
   margin: 5px;
-  font-weight: bold;
+  display: inline-block;
   transition: 0.3s;
 }
 
 .link:hover {
-  background: var(--verde);
-  color: var(--branco);
-  transform: scale(1.05);
+  background: rgb(31, 122, 99);
+  color: white;
 }
 
-/* links das marcas de bicicletas */
+/* Links do rodapé */
 .linkbi {
-  color: var(--verde);
-  font-weight: bold;
+  color: rgb(31, 122, 99);
 }
 
 .linkbi:hover {
-  color: var(--verde-escuro);
-  text-decoration: underline;
+  color: rgb(20, 92, 74);
 }
 
-/* conteúdo principal */
+/* Conteúdo  */
 main {
-  max-width: 1000px;
+  max-width: 900px;
   margin: auto;
   padding: 20px;
 }
 
 /* ainda não sei */
 section {
-  background: var(--card);
   margin-top: 20px;
   padding: 20px;
-  border-radius: 12px;
-  border-left: 6px solid var(--verde);
-  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
-  transition: 0.3s;
+  border-radius: 10px;
+  background: rgb(248, 250, 252);
+  border-left: 5px solid rgb(31, 122, 99);
 }
 
-section:hover {
-  transform: translateY(-4px);
-}
-
-/* Títulos */
+/* Títulos bacana */
 h1 {
   margin-bottom: 10px;
 }
 
 h2 {
-  color: var(--azul);
   margin-bottom: 10px;
-  border-bottom: 2px solid var(--verde);
-  padding-bottom: 5px;
+  color: rgb(29, 53, 87);
 }
 
-h3 {
-  margin-top: 10px;
-  color: var(--texto);
-}
-
-/* listas */
+/* Listas */
 ul {
-  margin-top: 10px;
   padding-left: 20px;
 }
 
-li {
-  margin-bottom: 5px;
-}
-
-/* imagens bacana */
+/* Imagens aparentes */
 img {
   width: 100%;
   border-radius: 10px;
   margin-top: 10px;
 }
 
-/* Banner mais aparente */
-.banner-total img,
-.full img {
-  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
-}
-
-/* não sei ainda */
+/* Footer */
 footer {
   text-align: center;
   padding: 15px;
-  margin-top: 30px;
-  background: var(--azul-escuro);
-  color: var(--branco);
-}
-
-/* RESPONSIVO */
-@media (max-width: 600px) {
-  .box-introducao {
-    padding: 25px 10px;
-  }
-
-  .link {
-    padding: 8px 15px;
-  }
+  margin-top: 20px;
+  background: rgb(15, 23, 42);
+  color: white;
 }
 
 
