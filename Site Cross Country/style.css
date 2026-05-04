@@ -1,81 +1,157 @@
-@charset  "UTF-8";
-body { 
-font-family: Arial, Helvetica, sans-serif;
-background-color: #aac3da;
-margin: 0;
-padding: 0;
+@charset "UTF-8";
+
+/* Reset porque o navegador não colabora comigo */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
+/* paletinha de cores legais */
+:root {
+  --verde: #1f7a63;
+  --verde-escuro: #145c4a;
+  --azul: #1d3557;
+  --azul-escuro: #0f172a;
+  --fundo: #e6ecf2;
+  --card: #f8fafc;
+  --texto: #1e293b;
+  --branco: #ffffff;
+}
 
+/* base do conteúdo */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to bottom, #dbe4ec, #e6ecf2);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* header */
 .box-introducao {
-    padding: 20px;
-    text-align: center;
-    background-color: #f5f5f5;
-    box-shadow: 2px 3px 5px rgb(44, 41, 41);
-    background: linear-gradient(to top, #6496c5,#251a9e);  
-}
- 
-
-.box-introducao {
-    padding: 20px;
-    background-color: #f5f5f5;
-    margin: 0 auto;
-    text-align: center;
+  background: linear-gradient(135deg, var(--verde), var(--azul));
+  color: var(--branco);
+  padding: 35px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 }
 
+/* menu de navegação */
+nav {
+  margin-top: 15px;
+}
 
+/* Botões */
 .link {
-    display: inline-block;
-    text-decoration: none;
-    color: rgb(0, 0, 0);
-    background-color:#aac3da ;
-    padding: 10px 20px;
-    border-radius: 8px;
-    transition: 0.3s;
-    
+  display: inline-block;
+  background: var(--branco);
+  color: var(--azul);
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 5px;
+  font-weight: bold;
+  transition: 0.3s;
 }
-
 
 .link:hover {
-    background-color: #485074;
+  background: var(--verde);
+  color: var(--branco);
+  transform: scale(1.05);
 }
 
+/* links das marcas de bicicletas */
 .linkbi {
-    color: #4d4747;
+  color: var(--verde);
+  font-weight: bold;
 }
 
+.linkbi:hover {
+  color: var(--verde-escuro);
+  text-decoration: underline;
+}
+
+/* conteúdo principal */
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ainda não sei */
+section {
+  background: var(--card);
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 6px solid var(--verde);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+section:hover {
+  transform: translateY(-4px);
+}
+
+/* Títulos */
+h1 {
+  margin-bottom: 10px;
+}
 
 h2 {
-    text-align: left;
-    background-color: #53567e;
-    box-shadow: 2px 3px 5px rgb(32, 31, 31);
-    
+  color: var(--azul);
+  margin-bottom: 10px;
+  border-bottom: 2px solid var(--verde);
+  padding-bottom: 5px;
 }
 
-
-
-.banner-total img {
-    width: 90%; 
-    height: auto;
-    display: block;
-    margin:  auto;
-    margin-top: 30px;
-    border-radius: 5px;
+h3 {
+  margin-top: 10px;
+  color: var(--texto);
 }
 
+/* listas */
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
 
+li {
+  margin-bottom: 5px;
+}
 
+/* imagens bacana */
+img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
 
+/* Banner mais aparente */
+.banner-total img,
 .full img {
-    width: 90%; 
-    height: auto;
-    display: block;
-    margin:  auto;
-    margin-top: 30px;
-    border-radius: 5px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
 }
 
+/* não sei ainda */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  background: var(--azul-escuro);
+  color: var(--branco);
+}
 
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  .box-introducao {
+    padding: 25px 10px;
+  }
+
+  .link {
+    padding: 8px 15px;
+  }
+}
 
 
 
