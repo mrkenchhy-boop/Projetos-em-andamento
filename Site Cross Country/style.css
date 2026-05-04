@@ -60,13 +60,24 @@ main {
 }
 
 /* ainda não sei um bom nome */
-section {
+section  {
   margin-top: 20px;
   padding: 20px;
   border-radius: 10px;
   background: rgb(248, 250, 252);
   border-left: 5px solid rgb(31, 122, 99);
 }
+
+.titulo-artigo  {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgb(248, 250, 252);
+  border-left: 5px solid rgb(31, 122, 99);
+}
+
+
+
 
 /* Títulos bacana */
 h1 {
@@ -89,6 +100,17 @@ img {
   border-radius: 10px;
   margin-top: 10px;
 }
+
+/* efeito para as imagens se moverem um pouco quando passar o mouse por cima */
+.banner-total img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.banner-total img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
 
 /* Footer */
 footer {
